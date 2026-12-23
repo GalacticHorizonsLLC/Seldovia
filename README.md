@@ -1,8 +1,15 @@
-# Seldovia source files
+# Seldovia Font
 
 Seldovia is a modified version of Microsoft Selawik. The source here contains the editable Light, Regular, and Bold UFO masters, the associated glyph outlines and metadata, kerning feature data, the Superpolator 3 project, and a standard Designspace document for building the variable font.
 
 The original Selawik design is credited to Aaron Bell and Microsoft Corporation. The Seldovia modifications in this package are by Galactic Horizons LLC. Microsoft’s original copyright, trademark, and Reserved Font Name notices are retained in the source metadata and license. The modified family is named **Seldovia**.
+
+Since Selawik hasn't been updated in over a decade, Seldovia is designed to address known shortcomings of Selawik. These include:
+- The capital A crossbar was raised to the vertical position of the E mid-stroke in each weight. Its horizontal extent is trimmed to the A's outer leg intersections at the upper edge of the bar. The leg contours and the upper counter remain unchanged.
+- The terminal on the lowercase b stem was squared at the baseline. The upper stem terminals on p, q, r, n, and m were squared by extending their short diagonal endings to flat horizontal caps.
+- The Bold cent, dollar, and oslash strokes were made continuous to match the corresponding Light and Regular masters and to make the glyph outlines interpolate across the weight axis.
+- Contour order was aligned between the Light, Regular, and Bold masters for quotedblleft and quotedblright.
+- Seldovia has font variable support. This is found in the TrueType variable font with a continuous Weight (wght) axis from 300 to 700, defaulting to 400. It includes Light, Semilight, Regular, Semibold, and Bold.
 
 ## Contents
 
