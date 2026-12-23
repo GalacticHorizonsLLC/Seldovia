@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotless" format="2">
+  <advance width="582"/>
+  <unicode hex="0131"/>
+  <anchor x="360" y="10" name="ogonek"/>
+  <anchor x="291" y="0" name="bottom"/>
+  <anchor x="291" y="974" name="top"/>
+  <outline>
+    <contour>
+      <point x="449" y="0" type="line"/>
+      <point x="449" y="974" type="line"/>
+      <point x="133" y="974" type="line"/>
+      <point x="133" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>
