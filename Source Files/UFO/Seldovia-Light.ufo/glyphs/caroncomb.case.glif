@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb.case" format="2">
+  <advance width="600"/>
+  <anchor x="392" y="1524" name="top"/>
+  <anchor x="390" y="974" name="_top"/>
+  <outline>
+    <contour>
+      <point x="412" y="1187" type="line"/>
+      <point x="683" y="1422" type="line"/>
+      <point x="551" y="1422" type="line"/>
+      <point x="391" y="1284" type="line"/>
+      <point x="233" y="1422" type="line"/>
+      <point x="87" y="1422" type="line"/>
+      <point x="367" y="1187" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>
