@@ -10,6 +10,7 @@ Since Selawik hasn't been updated in over a decade, Seldovia is designed to addr
 - The Bold cent, dollar, and oslash strokes were made continuous to match the corresponding Light and Regular masters and to make the glyph outlines interpolate across the weight axis.
 - Contour order was aligned between the Light, Regular, and Bold masters for quotedblleft and quotedblright.
 - Seldovia has font variable support. This is found in the TrueType variable font with a continuous Weight (wght) axis from 300 to 700, defaulting to 400. It includes Light, Semilight, Regular, Semibold, and Bold.
+- Kerning is updated to be consistent with Segoe UI.
 
 ## Contents
 
